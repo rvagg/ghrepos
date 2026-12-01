@@ -1,3 +1,10 @@
+## [3.0.18](https://github.com/rvagg/ghrepos/compare/v3.0.17...v3.0.18) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#32](https://github.com/rvagg/ghrepos/issues/32)) ([7844107](https://github.com/rvagg/ghrepos/commit/78441079f062211c7e94b70b2433af051f8c2122))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#30](https://github.com/rvagg/ghrepos/issues/30)) ([4157ee3](https://github.com/rvagg/ghrepos/commit/4157ee3a6216bf48f9e9ca9f33549332bc6a727c))
+
 ## [3.0.17](https://github.com/rvagg/ghrepos/compare/v3.0.16...v3.0.17) (2026-11-03)
 
 ### Trivial Changes
